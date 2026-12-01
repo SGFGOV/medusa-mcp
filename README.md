@@ -117,7 +117,7 @@ You can convert this MCP server into a Claude Skill using the `mcp-to-skill.py` 
 3. **Generate a Skill for this server** using the provided `mcp-to-skill.json` config:
 
    ```bash
-   python mcp-to-skill.py --mcp-config mcp-to-skill.json --output-dir ./skills/medusa-mcp
+   python mcp_to_skill.py --mcp-config mcp_to_skill.json --output-dir ./skills/medusa-mcp
    ```
 
    This will create:
